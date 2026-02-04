@@ -1,0 +1,305 @@
+* {
+  padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  width: 100vw;
+  background-color: #0a0a0a;
+}
+body .container {
+  width: 100%;
+  display: flex;
+  position: relative;
+}
+@media (max-width: 768px) {
+  body .container {
+    flex-direction: column;
+  }
+}
+body .container .profileside {
+  height: 100vh;
+  width: 25%;
+  background-color: #0a0a0a;
+  position: fixed;
+  border-left: 1px solid #a7a7ab;
+  border-right: 1px solid #a7a7ab;
+  margin: 0 2rem;
+  color: #a7a7ab;
+}
+@media (max-width: 768px) {
+  body .container .profileside {
+    width: 100%;
+    margin: 0;
+  }
+}
+body .container .profileside .yu {
+  padding: 0 1rem;
+  margin: 2rem;
+}
+@media (max-width: 768px) {
+  body .container .profileside .yu {
+    width: 100%;
+    margin: 0;
+  }
+}
+body .container .profileside h4 {
+  padding: 0 2rem;
+  font-size: 36px;
+}
+body .container .profileside p {
+  font-size: 20px;
+  padding: 0 2rem;
+}
+body .container .profileside .cta {
+  padding: 3rem;
+  display: flex;
+  gap: 1rem;
+}
+body .container .profileside .cta img {
+  border: 1px solid #a7a7ab;
+  padding: 0.4rem;
+  border-radius: 1rem;
+}
+body .container .profileside .like {
+  padding: 0 1.5rem;
+  font-size: 30px;
+}
+@media (max-width: 768px) {
+  body .container .profileside .like {
+    width: 100%;
+    display: inline-block;
+    font-size: 22px;
+  }
+}
+body .container .profileside .like a {
+  text-decoration: none;
+  color: #a7a7ab;
+}
+body .container .profileside .like:hover a {
+  text-decoration: underline;
+}
+@media (max-width: 768px) {
+  body .container .profileside {
+    width: 100%;
+    position: relative;
+  }
+}
+body .container .main {
+  width: 70%;
+  height: 200vh;
+  background-color: #0a0a0a;
+  overflow: scroll;
+  margin-left: 30%;
+  padding: 6rem 5rem;
+}
+@media (max-width: 768px) {
+  body .container .main {
+    width: 100%;
+  }
+}
+body .container .main h5 {
+  width: 10%;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  color: #9c9c9c;
+  box-shadow: rgba(255, 255, 255, 0.35) 0px 5px 15px;
+  margin: 3rem 0;
+  border-radius: 1rem;
+  border: 1px solid #9c9c9c;
+}
+@media (max-width: 768px) {
+  body .container .main h5 {
+    width: 28%;
+  }
+}
+body .container .main h1 {
+  font-size: 55px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  font-weight: 200;
+}
+@media (max-width: 768px) {
+  body .container .main h1 {
+    font-size: 35px;
+  }
+}
+body .container .main .lab {
+  color: #a7a7ab;
+}
+body .container .main .lam {
+  color: #c90cf0;
+}
+body .container .main .wop {
+  padding: 2rem 0;
+  color: #a7a7ab;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body .container .main .nutt a {
+  text-decoration: none;
+  padding: 0.6rem;
+  margin: 0 2rem;
+  border-radius: 2rem;
+  border: 1px solid #a7a7ab;
+  color: white;
+  font-weight: 400;
+  font-family: Arial, Helvetica, sans-serif;
+}
+@media (max-width: 768px) {
+  body .container .main .nutt a {
+    flex-direction: column;
+    display: block;
+    margin: 2rem;
+  }
+}
+body .container .main .nutt .moo {
+  background-color: #c90cf0;
+}
+body .container .main .nutt h4 {
+  width: 10%;
+  border: 1px solid #9c9c9c;
+  color: #9c9c9c;
+  border-radius: 1rem;
+  display: flex;
+  font-weight: 400;
+  justify-content: center;
+  margin: 3rem 0;
+}
+@media (max-width: 768px) {
+  body .container .main .nutt h4 {
+    width: 32%;
+  }
+}
+body .container .main .mefo {
+  color: #9c9c9c;
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem 0;
+}
+body .container .main .tefo {
+  color: #9c9c9c;
+  font-size: 24px;
+  font-weight: 250;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 3rem 0;
+}
+body .container .main .bow {
+  padding: 5rem 0;
+}
+@media (max-width: 768px) {
+  body .container .main .max img {
+    width: 100%;
+  }
+}
+body .container .main .mini {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0.1rem 0;
+  gap: 0.1rem;
+}
+@media (max-width: 768px) {
+  body .container .main .mini {
+    display: inline-block;
+    width: 100%;
+  }
+}
+body .container .main .img1 {
+  width: 60%;
+  box-shadow: rgba(255, 255, 255, 0.35) 0px 5px 15px;
+  border-radius: 1rem;
+  padding: 2rem;
+  margin: 1rem 0;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+@media (max-width: 768px) {
+  body .container .main .img1 {
+    display: inline-block;
+    width: 66%;
+  }
+}
+body .container .main .img1 p {
+  display: flex;
+  color: #a7a7ab;
+  position: absolute;
+  top: 80%;
+  left: 40%;
+}
+body .container .main .mix h4 {
+  padding: 0.5rem;
+  width: 14%;
+  border-radius: 2rem;
+}
+@media (max-width: 768px) {
+  body .container .main .mix h4 {
+    width: 36%;
+    padding: 0;
+  }
+}
+@media (max-width: 768px) {
+  body .container .main .won h4 {
+    width: 30%;
+  }
+}
+body .container .main .cont img {
+  margin: 0 2rem;
+}
+body .container .main .address {
+  color: #a7a7ab;
+  display: flex;
+  gap: 3rem;
+}
+@media (max-width: 768px) {
+  body .container .main .address {
+    flex-direction: column;
+  }
+}
+body .container .main .bottom {
+  color: aliceblue;
+}
+body .container .main .bottom input {
+  width: 100%;
+  border: none;
+  border: 1px solid #9c9c9c;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: #0a0a0a;
+}
+body .container .main .mvp {
+  height: 30vh;
+}
+body .container .main .butm {
+  margin-left: -2rem;
+  margin-top: 1rem;
+}
+@media (max-width: 768px) {
+  body .container .main {
+    width: 100%;
+    margin-left: 0%;
+  }
+}
+body .container .nav {
+  width: 6%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: fixed;
+  right: 2rem;
+  border-radius: 1rem;
+  top: 19%;
+  border: 1px solid black;
+  padding: 2rem 1rem;
+  gap: 1rem;
+}
+body .container .nav a {
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  body .container .nav {
+    display: none;
+  }
+}/*# sourceMappingURL=style.css.map */
